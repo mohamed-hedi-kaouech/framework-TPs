@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const MONGO_URI="mongodb+srv://hedi:hedi645321@cluster0.5wekk.mongodb.net/";
+const MONGO_URI=process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/tp2';
 const PORT=3000;
 
 
